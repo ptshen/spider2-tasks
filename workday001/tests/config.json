@@ -1,0 +1,25 @@
+{
+  "instance_id": "workday001",
+  "result_db": "/workspace/workday.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "workday__organization_overview"
+  ],
+  "condition_cols": [
+    [
+      0,
+      1,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  ],
+  "ignore_orders": [
+    true
+  ]
+}

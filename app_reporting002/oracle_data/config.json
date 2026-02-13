@@ -1,0 +1,41 @@
+{
+  "instance_id": "app_reporting002",
+  "result_db": "/workspace/app_reporting.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "int_apple_store__overview",
+    "int_google_play__overview",
+    "app_reporting__overview_report"
+  ],
+  "condition_cols": [
+    [
+      1,
+      2,
+      3,
+      6
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  ],
+  "ignore_orders": [
+    true,
+    true,
+    true
+  ]
+}

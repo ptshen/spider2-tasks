@@ -1,0 +1,57 @@
+{
+  "instance_id": "f1001",
+  "result_db": "/workspace/f1.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "finishes_by_driver",
+    "most_fastest_laps",
+    "most_podiums",
+    "most_pole_positions"
+  ],
+  "condition_cols": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      11,
+      12,
+      15,
+      16,
+      19,
+      20,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    [
+      0,
+      1,
+      2
+    ]
+  ],
+  "ignore_orders": [
+    true,
+    true,
+    true,
+    true
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "instance_id": "salesforce001",
+  "result_db": "/workspace/salesforce.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "salesforce__daily_activity"
+  ],
+  "condition_cols": [
+    [
+      0,
+      1,
+      2,
+      3,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  ],
+  "ignore_orders": [
+    true
+  ]
+}

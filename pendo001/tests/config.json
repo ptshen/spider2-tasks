@@ -1,0 +1,29 @@
+{
+  "instance_id": "pendo001",
+  "result_db": "/workspace/pendo.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "pendo__guide_daily_metrics",
+    "pendo__page_daily_metrics"
+  ],
+  "condition_cols": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      2,
+      5,
+      6,
+      7,
+      8
+    ]
+  ],
+  "ignore_orders": [
+    true,
+    true
+  ]
+}

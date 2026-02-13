@@ -1,0 +1,17 @@
+{
+  "instance_id": "recharge002",
+  "result_db": "/workspace/recharge.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "recharge__customer_daily_rollup"
+  ],
+  "condition_cols": [
+    [
+      0,
+      37
+    ]
+  ],
+  "ignore_orders": [
+    true
+  ]
+}

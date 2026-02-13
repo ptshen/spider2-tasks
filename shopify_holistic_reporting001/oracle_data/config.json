@@ -1,0 +1,24 @@
+{
+  "instance_id": "shopify_holistic_reporting001",
+  "result_db": "/workspace/shopify_holistic_reporting.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "shopify_holistic_reporting__daily_customer_metrics"
+  ],
+  "condition_cols": [
+    [
+      0,
+      2,
+      6,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ]
+  ],
+  "ignore_orders": [
+    true
+  ]
+}

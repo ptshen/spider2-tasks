@@ -1,0 +1,29 @@
+{
+  "instance_id": "airbnb001",
+  "result_db": "/workspace/airbnb.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "dim_listings_hosts",
+    "mom_agg_reviews"
+  ],
+  "condition_cols": [
+    [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    [
+      0,
+      1,
+      3
+    ]
+  ],
+  "ignore_orders": [
+    true,
+    true
+  ]
+}

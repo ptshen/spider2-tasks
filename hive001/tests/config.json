@@ -1,0 +1,26 @@
+{
+  "instance_id": "hive001",
+  "result_db": "/workspace/hive.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "stg_covid__cases",
+    "covid_cases"
+  ],
+  "condition_cols": [
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      1,
+      2
+    ]
+  ],
+  "ignore_orders": [
+    true,
+    true
+  ]
+}

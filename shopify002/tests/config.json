@@ -1,0 +1,26 @@
+{
+  "instance_id": "shopify002",
+  "result_db": "/workspace/shopify.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "shopify__discounts"
+  ],
+  "condition_cols": [
+    [
+      0,
+      1,
+      2,
+      3,
+      29,
+      30,
+      32,
+      33,
+      34,
+      35,
+      36
+    ]
+  ],
+  "ignore_orders": [
+    true
+  ]
+}

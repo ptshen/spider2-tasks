@@ -1,0 +1,28 @@
+{
+  "instance_id": "hubspot001",
+  "result_db": "/workspace/hubspot.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "hubspot__contacts",
+    "hubspot__email_campaigns"
+  ],
+  "condition_cols": [
+    [
+      0,
+      3,
+      5,
+      6
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  ],
+  "ignore_orders": [
+    true,
+    true
+  ]
+}

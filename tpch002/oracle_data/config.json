@@ -1,0 +1,37 @@
+{
+  "instance_id": "tpch002",
+  "result_db": "/workspace/tpch.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "EUR_LOWCOST_BRASS_SUPPLIERS",
+    "UK_Lowcost_Brass_Suppliers"
+  ],
+  "condition_cols": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  ],
+  "ignore_orders": [
+    true,
+    true
+  ]
+}

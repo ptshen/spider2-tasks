@@ -1,0 +1,48 @@
+{
+  "instance_id": "social_media001",
+  "result_db": "/workspace/social_media.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "social_media_reporting__instagram_posts_reporting",
+    "social_media_reporting__twitter_posts_reporting",
+    "social_media_reporting__rollup_report"
+  ],
+  "condition_cols": [
+    [
+      0,
+      1,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    [
+      0,
+      1,
+      3,
+      5,
+      7
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ]
+  ],
+  "ignore_orders": [
+    true,
+    true,
+    true
+  ]
+}

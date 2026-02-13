@@ -1,0 +1,41 @@
+{
+  "instance_id": "divvy001",
+  "result_db": "/workspace/divvy.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "stg_divvy_data",
+    "facts_divvy"
+  ],
+  "condition_cols": [
+    [
+      0,
+      1,
+      2,
+      3,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10
+    ]
+  ],
+  "ignore_orders": [
+    true,
+    true
+  ]
+}

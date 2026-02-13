@@ -1,0 +1,37 @@
+{
+  "instance_id": "google_play002",
+  "result_db": "/workspace/google_play.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "google_play__overview_report"
+  ],
+  "condition_cols": [
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ]
+  ],
+  "ignore_orders": [
+    true
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "instance_id": "playbook002",
+  "result_db": "/workspace/playbook.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "attribution_touches",
+    "cpa_and_roas"
+  ],
+  "condition_cols": [
+    [
+      15,
+      16,
+      17,
+      18
+    ],
+    [
+      0,
+      1,
+      2
+    ]
+  ],
+  "ignore_orders": [
+    true,
+    true
+  ]
+}

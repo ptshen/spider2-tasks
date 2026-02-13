@@ -1,0 +1,57 @@
+{
+  "instance_id": "sap001",
+  "result_db": "/workspace/sap.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "sap__0fi_gl_10",
+    "sap__0fi_gl_14"
+  ],
+  "condition_cols": [
+    [
+      0,
+      1,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      12,
+      13,
+      15,
+      17,
+      25,
+      26,
+      27,
+      28,
+      30,
+      31
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      9,
+      10,
+      11,
+      13,
+      27,
+      28,
+      29,
+      30,
+      32,
+      37,
+      38,
+      51,
+      52
+    ]
+  ],
+  "ignore_orders": [
+    true,
+    true
+  ]
+}

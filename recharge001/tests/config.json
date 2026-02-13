@@ -1,0 +1,22 @@
+{
+  "instance_id": "recharge001",
+  "result_db": "/workspace/recharge.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "recharge__charge_line_item_history"
+  ],
+  "condition_cols": [
+    [
+      0,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  ],
+  "ignore_orders": [
+    true
+  ]
+}

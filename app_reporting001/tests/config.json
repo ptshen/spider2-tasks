@@ -1,0 +1,31 @@
+{
+  "instance_id": "app_reporting001",
+  "result_db": "/workspace/app_reporting.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "app_reporting__app_version_report",
+    "app_reporting__os_version_report"
+  ],
+  "condition_cols": [
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  ],
+  "ignore_orders": [
+    true,
+    true
+  ]
+}

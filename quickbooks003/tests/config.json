@@ -1,0 +1,42 @@
+{
+  "instance_id": "quickbooks003",
+  "result_db": "/workspace/quickbooks.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "quickbooks__balance_sheet",
+    "quickbooks__general_ledger_by_period"
+  ],
+  "condition_cols": [
+    [
+      0,
+      1,
+      2,
+      4,
+      6,
+      8,
+      9,
+      10,
+      14,
+      15,
+      16
+    ],
+    [
+      0,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      11,
+      15,
+      16,
+      17,
+      18
+    ]
+  ],
+  "ignore_orders": [
+    true,
+    true
+  ]
+}

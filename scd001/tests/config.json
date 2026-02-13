@@ -1,0 +1,39 @@
+{
+  "instance_id": "scd001",
+  "result_db": "/workspace/scd.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "fct_jafflegaggle",
+    "rpt_corporate_accounts"
+  ],
+  "condition_cols": [
+    [
+      0,
+      1,
+      5,
+      6,
+      9,
+      10,
+      13,
+      14,
+      17
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      6,
+      9,
+      10,
+      13,
+      16,
+      17,
+      18
+    ]
+  ],
+  "ignore_orders": [
+    true,
+    true
+  ]
+}

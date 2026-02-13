@@ -1,0 +1,35 @@
+{
+  "instance_id": "greenhouse001",
+  "result_db": "/workspace/greenhouse.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "greenhouse__application_enhanced",
+    "greenhouse__job_enhanced"
+  ],
+  "condition_cols": [
+    [
+      1,
+      2,
+      4,
+      5,
+      6,
+      8,
+      14,
+      15
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+    ]
+  ],
+  "ignore_orders": [
+    true,
+    true
+  ]
+}

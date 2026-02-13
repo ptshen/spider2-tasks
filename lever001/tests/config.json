@@ -1,0 +1,22 @@
+{
+  "instance_id": "lever001",
+  "result_db": "/workspace/lever.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "lever__posting_enhanced"
+  ],
+  "condition_cols": [
+    [
+      1,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10
+    ]
+  ],
+  "ignore_orders": [
+    true
+  ]
+}

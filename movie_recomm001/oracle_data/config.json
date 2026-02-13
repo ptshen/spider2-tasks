@@ -1,0 +1,20 @@
+{
+  "instance_id": "movie_recomm001",
+  "result_db": "/workspace/movie_recomm.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "user_watched_movies"
+  ],
+  "condition_cols": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  ],
+  "ignore_orders": [
+    true
+  ]
+}

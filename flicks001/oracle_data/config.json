@@ -1,0 +1,26 @@
+{
+  "instance_id": "flicks001",
+  "result_db": "/workspace/flicks.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "actor_rating_by_total_movie",
+    "movie_actor_by_year"
+  ],
+  "condition_cols": [
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      1,
+      2
+    ]
+  ],
+  "ignore_orders": [
+    true,
+    true
+  ]
+}

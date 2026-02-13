@@ -1,0 +1,45 @@
+{
+  "instance_id": "f1002",
+  "result_db": "/workspace/f1.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "finishes_by_constructor",
+    "driver_championships",
+    "construtor_drivers_championships"
+  ],
+  "condition_cols": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      11,
+      12,
+      15,
+      16,
+      19,
+      20,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "ignore_orders": [
+    true,
+    true,
+    true
+  ]
+}

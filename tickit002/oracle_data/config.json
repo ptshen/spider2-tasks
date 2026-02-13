@@ -1,0 +1,38 @@
+{
+  "instance_id": "tickit002",
+  "result_db": "/workspace/tickit.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "dim_events",
+    "fct_listings"
+  ],
+  "condition_cols": [
+    [
+      1,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13
+    ]
+  ],
+  "ignore_orders": [
+    true,
+    true
+  ]
+}

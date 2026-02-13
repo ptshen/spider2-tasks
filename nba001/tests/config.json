@@ -1,0 +1,35 @@
+{
+  "instance_id": "nba001",
+  "result_db": "/workspace/nba.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "reg_season_summary",
+    "season_summary"
+  ],
+  "condition_cols": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    [
+      0,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  ],
+  "ignore_orders": [
+    true,
+    true
+  ]
+}

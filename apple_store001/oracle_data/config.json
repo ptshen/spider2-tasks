@@ -1,0 +1,37 @@
+{
+  "instance_id": "apple_store001",
+  "result_db": "/workspace/apple_store.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "apple_store__source_type_report",
+    "apple_store__territory_report"
+  ],
+  "condition_cols": [
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  ],
+  "ignore_orders": [
+    true,
+    true
+  ]
+}

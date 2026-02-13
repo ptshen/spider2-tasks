@@ -1,0 +1,18 @@
+{
+  "instance_id": "retail001",
+  "result_db": "/workspace/retail.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "report_customer_invoices"
+  ],
+  "condition_cols": [
+    [
+      0,
+      1,
+      2
+    ]
+  ],
+  "ignore_orders": [
+    true
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "instance_id": "reddit001",
+  "result_db": "/workspace/reddit.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "prod_posts_ghosts",
+    "prod_comments_ghosts"
+  ],
+  "condition_cols": [
+    [
+      0,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      19
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      5,
+      10,
+      11,
+      12
+    ]
+  ],
+  "ignore_orders": [
+    true,
+    true
+  ]
+}

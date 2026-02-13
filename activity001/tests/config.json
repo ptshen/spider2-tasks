@@ -1,0 +1,29 @@
+{
+  "instance_id": "activity001",
+  "result_db": "/workspace/activity.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "dataset__aggregate_after_1",
+    "dataset__aggregate_all_ever_1"
+  ],
+  "condition_cols": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  ],
+  "ignore_orders": [
+    true,
+    true
+  ]
+}

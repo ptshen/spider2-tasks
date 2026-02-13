@@ -1,0 +1,27 @@
+{
+  "instance_id": "asset001",
+  "result_db": "/workspace/asset.duckdb",
+  "gold_db": "/tests/gold.duckdb",
+  "condition_tabs": [
+    "bar_quotes",
+    "book_value"
+  ],
+  "condition_cols": [
+    [
+      1,
+      3,
+      4,
+      5,
+      6
+    ],
+    [
+      1,
+      3,
+      4
+    ]
+  ],
+  "ignore_orders": [
+    true,
+    true
+  ]
+}
